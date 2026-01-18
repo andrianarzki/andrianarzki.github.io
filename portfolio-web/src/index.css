@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased selection:bg-cyan-500/30;
+  font-family: var(--font-sans);
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-slate-900/50 backdrop-blur-xl border border-slate-800/50 shadow-xl;
+  }
+  .glass-panel {
+    @apply bg-slate-800/30 backdrop-blur-md border border-slate-700/30;
+  }
+  .glow-text {
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+  }
+}
